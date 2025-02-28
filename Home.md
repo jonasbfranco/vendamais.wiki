@@ -1,0 +1,48 @@
+```shell
+npx create-next-app@latest
+```
+
+```shell
+Would you like to use TypeScript? No / `Yes`
+Would you like to use ESLint? No / `Yes`
+Would you like to use Tailwind CSS? No / `Yes`
+Would you like your code inside a `src/` directory? No / `Yes`
+Would you like to use App Router? (recommended) No / `Yes`
+Would you like to use Turbopack for `next dev`?  No / `Yes`
+Would you like to customize the import alias (`@/*` by default)? `No` / Yes
+What import alias would you like configured? @/*
+```
+
+Instalar icones
+```shell
+npm install  @tabler/icons-react
+```
+
+Configurando o Banco de Dados
+```shell
+npm install prisma --save-dev
+
+npx prisma init --datasource-provider sqlite
+```
+
+```shell
+npm install prisma --save-dev
+```
+
+```shell
+npm i -g vercel
+
+vercel login
+
+vercel env add DATABASE_URL
+
+vercel rm env DATABASE_URL
+
+vercel --prod
+
+vercel logout
+```
+
+
+```shell
+```
