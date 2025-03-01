@@ -43,6 +43,13 @@ vercel --prod
 vercel logout
 ```
 
+### Para funcionar o banco neon na vercel, inserir esta linha no arquivo package.json dentro de "scripts": {}
+```shell
+"scripts": {
+    "postinstall": "prisma generate"
+  },
+```
+
 
 ```shell
 ```
