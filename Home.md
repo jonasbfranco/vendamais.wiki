@@ -53,6 +53,9 @@ vercel logout
 ### Site para pegar validação do e-mail
 ```shell
 https://regexr.com/
+
+([A-Z])\w+[a-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?
+
 ```
 
 
