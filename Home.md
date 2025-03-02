@@ -18,12 +18,28 @@ Instalar icones
 npm install  @tabler/icons-react
 ```
 
-Configurando o Banco de Dados
+#### Configurando o Banco de Dados
 ```shell
 npm install prisma --save-dev
 
 npx prisma init --datasource-provider sqlite
+npx prisma init --datasource-provider postgresql
+
 ```
+
+#### Criiando a primeira migration
+```shell
+prisma migrate dev --name init
+```
+
+#### Quando alterar algo na Model ou criar uma tabela nova
+```shell
+prisma migrate dev --name added_job_title
+```
+
+
+
+
 
 ```shell
 npm install prisma --save-dev
