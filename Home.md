@@ -50,6 +50,11 @@ vercel logout
   },
 ```
 
+### Site para pegar validação do e-mail
+```shell
+https://regexr.com/
+```
+
 
 ```shell
 ```
