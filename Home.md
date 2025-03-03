@@ -78,7 +78,7 @@ https://regexr.com/
 
 
 ```shell
-npm i data-fns
+npm i date-fns
 ```
 
 
