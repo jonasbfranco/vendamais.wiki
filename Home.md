@@ -35,6 +35,8 @@ prisma migrate dev --name init
 #### Quando alterar algo na Model ou criar uma tabela nova
 ```shell
 prisma migrate dev --name added_job_title
+
+npx prisma migrate dev --name sessions
 ```
 
 
