@@ -78,4 +78,9 @@ https://regexr.com/
 
 
 ```shell
+npm i data-fns
+```
+
+
+```shell
 ```
